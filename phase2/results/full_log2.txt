@@ -1,0 +1,7 @@
+one (eps,seed) with 4 methods at 200 gens: 18.3s
+projected total for this run: 22.4 min
+[1/159] main  eps=0.1 seed=0 M0 (1.0s, elapsed 0.3 min)
+[2/159] main  eps=0.1 seed=0 M1 (21.4s, elapsed 0.7 min)
+[3/159] main  eps=0.1 seed=0 M2 (4.0s, elapsed 0.7 min)
+[4/159] main  eps=0.1 seed=0 M3 (4.1s, elapsed 0.8 min)
+[5/159] main  eps=0.5 seed=0 M0 (0.8s, elapsed 0.8 min)
